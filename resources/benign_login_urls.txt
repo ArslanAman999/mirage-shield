@@ -1,0 +1,35 @@
+# Starter list of REAL, legitimate login pages (label: benign, source: manual_login).
+# Why: if the benign set had no login pages, the model could cheat by learning
+# "has a password field = phishing". Many modern sites build their login page with
+# JavaScript, so the plain-HTTP fetch may see almost no text and mark them unusable.
+# That is fine: run "collect.py summary", keep the ones that work, and add more
+# server-rendered login pages (universities, local banks, forums, webmail) yourself.
+https://github.com/login
+https://login.yahoo.com/
+https://www.dropbox.com/login
+https://www.reddit.com/login/
+https://www.linkedin.com/login
+https://www.facebook.com/login/
+https://www.paypal.com/signin
+https://discord.com/login
+https://slack.com/signin
+https://www.zoom.us/signin
+https://id.atlassian.com/login
+https://www.netflix.com/login
+https://www.spotify.com/us/login/
+https://login.live.com/
+https://www.instagram.com/accounts/login/
+https://www.wikipedia.org/wiki/Special:UserLogin
+https://en.wikipedia.org/w/index.php?title=Special:UserLogin
+https://stackoverflow.com/users/login
+https://www.python.org/accounts/login/
+https://news.ycombinator.com/login
+# More server-rendered login pages (untested: some may be blocked, that is fine)
+https://pypi.org/account/login/
+https://rubygems.org/sign_in
+https://www.openstreetmap.org/login
+https://gitlab.com/users/sign_in
+https://codeberg.org/user/login
+https://wiki.archlinux.org/index.php?title=Special:UserLogin
+https://sourceforge.net/auth/
+https://login.ubuntu.com/

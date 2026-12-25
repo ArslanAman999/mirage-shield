@@ -1,0 +1,26 @@
+# Collected data: contains live phishing URLs and pages. NEVER commit.
+data/
+*.json.bak
+
+# RDAP server list cache created by osint.py
+rdap_bootstrap_cache.json
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets (LLM API keys)
+.env
+*.key
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

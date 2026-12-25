@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mirage-shield"
+version = "0.1.0"
+description = "Dual PhishingGuard for LLM: defending LLM-based phishing detection against URL self-claims and hidden prompt injection"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests", "tldextract", "cryptography"]
+
+[tool.setuptools.packages.find]
+include = ["mirageshield*"]

@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Dual PhishingGuard for LLM: defending LLM-based phishing detection against URL self-claims and hidden prompt injection"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["requests", "tldextract", "cryptography"]
+dependencies = ["requests", "tldextract", "cryptography", "beautifulsoup4"]
 
 [tool.setuptools.packages.find]
 include = ["mirageshield*"]
